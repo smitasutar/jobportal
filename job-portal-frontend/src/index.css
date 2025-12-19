@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-y: scroll; /* Force vertical scrollbar */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Navbar Separator */
+.nav-item-separator {
+  border-right: 1px solid rgba(255, 255, 255, 0.5); /* Light white separator */
+  padding-right: 10px; /* Space between text and separator */
+  margin-right: 10px; /* Space between separator and next item */
+}
+
+/* Remove separator for the last item */
+.navbar-nav .nav-item-separator:last-child {
+  border-right: none;
+  padding-right: 0;
+  margin-right: 0;
+}
